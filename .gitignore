@@ -1,0 +1,22 @@
+# Secrets
+.env
+*.env.local
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+dist/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Uploaded complaint photos (keep the folder, not the files)
+backend/uploads/*
+!backend/uploads/.gitkeep
+.pytest_cache/
